@@ -1,0 +1,11 @@
+{
+  "name": "js-utils-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test config-convert.test.mjs pdf-split.test.mjs rename.test.mjs env-diff.test.mjs csv-json.test.mjs dedup.test.mjs json-tool.test.mjs lib/fs-utils.test.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}

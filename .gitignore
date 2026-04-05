@@ -1,0 +1,7 @@
+node_modules/
+go/bin/
+rust/target/
+*.exe
+*.dll
+*.so
+*.dylib

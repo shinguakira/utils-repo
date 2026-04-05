@@ -1,0 +1,10 @@
+[package]
+name    = "pdf-split"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+common = { path = "../common" }
+anyhow = { workspace = true }
+clap   = { workspace = true }
+lopdf  = { workspace = true }

@@ -1,0 +1,5 @@
+{
+  "server": { "host": "localhost", "port": 8080, "ssl": false },
+  "database": { "host": "localhost", "port": 5432 },
+  "debug": true
+}

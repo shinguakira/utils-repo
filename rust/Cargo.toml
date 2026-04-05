@@ -1,0 +1,25 @@
+[workspace]
+members = [
+  "common",
+  "config-convert",
+  "csv-json",
+  "dedup",
+  "env-diff",
+  "json-tool",
+  "pdf-split",
+  "rename",
+]
+resolver = "2"
+
+[workspace.dependencies]
+anyhow    = "1"
+clap      = { version = "4", features = ["derive"] }
+colored   = "2"
+serde     = { version = "1", features = ["derive"] }
+serde_json = "1"
+csv       = "1"
+sha2      = "0.10"
+hex       = "0.4"
+regex     = "1"
+walkdir   = "2"
+lopdf     = "0.32"

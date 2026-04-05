@@ -1,0 +1,29 @@
+{
+  "name": "js-utils",
+  "version": "1.0.0",
+  "description": "ESM CLI utility toolkit for developer productivity",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "config-convert": "./config-convert.mjs",
+    "pdf-split": "./pdf-split.mjs",
+    "rename": "./rename.mjs",
+    "env-diff": "./env-diff.mjs",
+    "csv-json": "./csv-json.mjs",
+    "dedup": "./dedup.mjs",
+    "json-tool": "./json-tool.mjs"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "csv-parse": "^6.2.1",
+    "csv-stringify": "^6.7.0",
+    "fast-glob": "^3.3.3",
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
