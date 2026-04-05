@@ -1,7 +1,7 @@
 BINDIR := bin
 EXT    := $(if $(filter Windows_NT,$(OS)),.exe,)
 
-TOOLS := config-convert pdf-split rename env-diff csv-json dedup json-tool
+TOOLS := config-convert pdf-split pdf-png rename env-diff csv-json dedup json-tool
 
 .PHONY: all build test test-unit test-integration install clean
 
